@@ -1,0 +1,13 @@
+Dataset,Attribute,Missing,Blank
+Users,UserID,0,0
+Users,Gender,0,0
+Users,Age,0,0
+Users,Occupation,0,0
+Users,ZipCode,0,0
+Movies,MovieID,0,0
+Movies,Title,0,0
+Movies,Genres,0,0
+Ratings,UserID,0,0
+Ratings,MovieID,0,0
+Ratings,Rating,0,0
+Ratings,Timestamp,0,0

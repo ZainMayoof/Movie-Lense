@@ -1,0 +1,7 @@
+Pattern,Computed evidence,Implication for later experiments
+Positive ratings,57.52% of ratings are 4–5 stars,Association mining: examine the proposed liked threshold and its sensitivity.
+Age imbalance,Largest class 25–34 (34.70%); smallest Under 18 (3.68%),Classification: stratify splits and use macro-F1 and balanced accuracy.
+User activity,"Median 96; mean 165.6; maximum 2,314",Preprocessing and clustering: investigate skew and legitimate high activity.
+Representation,71.71% male users,Limit generalizations and examine subgroup performance where appropriate.
+Temporal coverage,148 weeks with at least 100 ratings,Forecasting: check contiguous coverage and chronological evaluation.
+Early-rating chronology,"774,028 events share within-user timestamps",Classification: assess tie-breaking sensitivity.

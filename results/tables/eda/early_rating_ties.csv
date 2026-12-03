@@ -1,0 +1,4 @@
+First N,Users with at least N ratings,Users with N+1 ratings,Tied boundaries,Tied boundary %
+5,6040,6040,3013,49.884105960264904
+10,6040,6040,3105,51.40728476821192
+20,6040,5954,3269,54.90426603963722

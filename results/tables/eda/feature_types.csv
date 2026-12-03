@@ -1,0 +1,13 @@
+Dataset,Attribute,Python type,Distinct values
+Users,UserID,int64,6040
+Users,Gender,object,2
+Users,Age,int64,7
+Users,Occupation,int64,21
+Users,ZipCode,object,3439
+Movies,MovieID,int64,3883
+Movies,Title,object,3883
+Movies,Genres,object,301
+Ratings,UserID,int64,6040
+Ratings,MovieID,int64,3706
+Ratings,Rating,int64,5
+Ratings,Timestamp,int64,458455
