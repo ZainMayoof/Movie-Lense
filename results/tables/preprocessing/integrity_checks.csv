@@ -1,0 +1,14 @@
+Check,Issues
+Duplicate user keys,0
+Duplicate movie keys,0
+Duplicate user/movie pairs,0
+Nonpositive identifiers,0
+Invalid ratings,0
+Invalid age codes,0
+Invalid gender codes,0
+Invalid occupation codes,0
+Unrecognized genre names,0
+Unmatched user keys,0
+Unmatched movie keys,0
+Unparseable timestamps,0
+Missing release years,0

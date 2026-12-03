@@ -1,0 +1,12 @@
+Step,Decision,Reason
+Integration,Validated many-to-one joins,Keep all ratings; preserve catalogue separately
+Missing and duplicate values,None detected,No imputation or removal necessary
+Units and redundant columns,UTC date replaces Unix seconds; postal code excluded,Consistent time unit; avoid unnecessary attributes
+Outliers,IQR and validity investigation; retain; log activity,Rare activity is plausible; reduce skew without deletion
+Genre encoding,Fixed multi-hot vocabulary; aggregate to shares,Represent multiple categories without arbitrary distances
+Predictors,"Rating statistics, release year, genre shares, log count",Behavior-only; exclude identifiers and demographics
+Validation,Stratified user-level 60/20/20; seed 42,Prevent overlapping users; reserve final test
+Scaling and reduction,"Training-only standardization, variance filter, 95% PCA",Compare validation metrics; avoid leakage
+Discretization,Liked if rating >=4; compare >=3 and >=5,Meaningful positive ratings; assess basket sensitivity
+Time aggregation,UTC Monday–Sunday; chronological split,Reduce noise; avoid future information
+First ratings,First 5/10/20; timestamp then MovieID; alternate order saved,Consistent comparison; timestamp ties require sensitivity check

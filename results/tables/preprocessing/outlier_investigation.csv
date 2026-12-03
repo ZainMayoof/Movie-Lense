@@ -1,0 +1,3 @@
+Flag,Users,MinCount,MaxCount,MeanRating,MinStar,MaxStar
+IQR flagged,475,456,2314,3.4000623680149564,1,5
+Not flagged,5565,20,454,3.72853688623023,1,5

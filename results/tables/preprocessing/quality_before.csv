@@ -1,0 +1,4 @@
+Table,Rows,Columns,Missing cells,Blank cells,Duplicate rows,Outer whitespace
+Users,6040,5,0,0,0,0
+Movies,3883,3,0,0,0,0
+Ratings,1000209,4,0,0,0,0
