@@ -1,0 +1,9 @@
+Itemset,Support
+Comedy + Drama,0.9261344816164293
+Drama + Thriller,0.7926465717124875
+Action + Drama,0.7800596223915204
+Comedy + Thriller,0.761510433918516
+Action + Comedy,0.7525670751904604
+Comedy + Drama + Thriller,0.7472673070553163
+Action + Comedy + Drama,0.7366677707850282
+Action + Thriller,0.699238158330573

@@ -1,0 +1,5 @@
+Baskets,Type,Itemset,Users,Why
+Movies,Maximal (and closed),Raiders of the Lost Ark (1981) + Star Wars: Episode IV - A New Hope (1977) + Star Wars: Episode V - The Empire Strikes Back (1980) + Star Wars: Episode VI - Return of the Jedi (1983),1075,No larger frequent itemset contains it
+Movies,"Closed, not maximal",Star Wars: Episode IV - A New Hope (1977) + Star Wars: Episode V - The Empire Strikes Back (1980) + Star Wars: Episode VI - Return of the Jedi (1983),1422,"Superset ""Raiders of the Lost Ark (1981) + Star Wars: Episode IV - A New Hope (1977) + Star Wars: Episode V - The Empire Strikes Back (1980) + Star Wars: Episode VI - Return of the Jedi (1983)"" is frequent but has fewer users (1,075)"
+Genres,Maximal (and closed),Action + Adventure + Comedy + Drama + Sci-Fi + Thriller,2159,No larger frequent itemset contains it
+Genres,"Closed, not maximal",Action + Comedy + Drama + Sci-Fi + Thriller,2687,"Superset ""Action + Adventure + Comedy + Drama + Sci-Fi + Thriller"" is frequent but has fewer users (2,159)"

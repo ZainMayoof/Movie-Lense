@@ -1,0 +1,7 @@
+Baskets,Min confidence,Rules,Rules with lift > 1,Rules with 2+ items on a side,Median lift,Distinct consequent items,Selected rules still passing
+Movies,0.5,564,564,252,1.8281083089772108,32,8/8
+Movies,0.6,323,323,191,1.9450693728582178,22,8/8
+Movies,0.7,184,184,144,2.0110362710915766,14,7/8
+Genres,0.5,653,506,484,1.2211383905004887,7,5/5
+Genres,0.6,539,416,395,1.231093538475377,7,5/5
+Genres,0.7,445,354,338,1.2364238620141088,6,5/5

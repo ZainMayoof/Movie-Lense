@@ -1,0 +1,7 @@
+Baskets,Algorithm,Min support,Min users,Itemsets,Size 1,Size 2,Size 3,Size 4+,Same itemsets and counts as Apriori
+Movies,Apriori,0.15,906,434,106,263,61,4,True
+Movies,FP-Growth,0.15,906,434,106,263,61,4,True
+Movies,ECLAT,0.15,906,434,106,263,61,4,True
+Genres,Apriori,0.35,2114,79,7,19,26,27,True
+Genres,FP-Growth,0.35,2114,79,7,19,26,27,True
+Genres,ECLAT,0.35,2114,79,7,19,26,27,True
