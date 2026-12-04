@@ -1,0 +1,49 @@
+Model,N,Feature set,Best CV macro-F1
+Decision Tree,5,all,0.1798552460821095
+Decision Tree,5,behaviour,0.1756814129236039
+Decision Tree,5,behaviour+genre ratings,0.18556339474590358
+Decision Tree,5,behaviour+movies,0.17692631439940112
+Decision Tree,10,all,0.18144301775193405
+Decision Tree,10,behaviour,0.19145838011776734
+Decision Tree,10,behaviour+genre ratings,0.18173242713736967
+Decision Tree,10,behaviour+movies,0.1848122002985124
+Decision Tree,20,all,0.18593758076439834
+Decision Tree,20,behaviour,0.18016134632303374
+Decision Tree,20,behaviour+genre ratings,0.18288761826569783
+Decision Tree,20,behaviour+movies,0.19317799213173995
+Naive Bayes,5,all,0.1968313626227551
+Naive Bayes,5,behaviour,0.19079944385361355
+Naive Bayes,5,behaviour+genre ratings,0.17043959630746475
+Naive Bayes,5,behaviour+movies,0.19555536998865145
+Naive Bayes,10,all,0.22247533796895896
+Naive Bayes,10,behaviour,0.2113501956887199
+Naive Bayes,10,behaviour+genre ratings,0.19750892841118764
+Naive Bayes,10,behaviour+movies,0.22187382001082384
+Naive Bayes,20,all,0.2624545458302333
+Naive Bayes,20,behaviour,0.1949622858174728
+Naive Bayes,20,behaviour+genre ratings,0.2031048286956091
+Naive Bayes,20,behaviour+movies,0.2618783035106726
+KNN,5,all,0.16985504747597488
+KNN,5,behaviour,0.16326968979596784
+KNN,5,behaviour+genre ratings,0.16054151917729342
+KNN,5,behaviour+movies,0.17301929948064595
+KNN,10,all,0.18846235884760257
+KNN,10,behaviour,0.1805293230882844
+KNN,10,behaviour+genre ratings,0.17522018018061306
+KNN,10,behaviour+movies,0.1922313217022687
+KNN,20,all,0.20471413487233775
+KNN,20,behaviour,0.18353860507636238
+KNN,20,behaviour+genre ratings,0.17398127296725013
+KNN,20,behaviour+movies,0.1991157677923076
+Logistic Regression,5,all,0.19246038010887778
+Logistic Regression,5,behaviour,0.16849281363711624
+Logistic Regression,5,behaviour+genre ratings,0.17643675877635936
+Logistic Regression,5,behaviour+movies,0.18346260245261917
+Logistic Regression,10,all,0.22325331323211572
+Logistic Regression,10,behaviour,0.19814705598072763
+Logistic Regression,10,behaviour+genre ratings,0.20084119090408237
+Logistic Regression,10,behaviour+movies,0.22448828993641307
+Logistic Regression,20,all,0.2709968304561563
+Logistic Regression,20,behaviour,0.19521503190364534
+Logistic Regression,20,behaviour+genre ratings,0.2057971844772723
+Logistic Regression,20,behaviour+movies,0.26456899477246487

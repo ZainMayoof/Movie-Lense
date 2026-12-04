@@ -1,0 +1,29 @@
+Data,Gender,Age group,Recall,Users
+Test,Female,Under 18,0.0625,16
+Test,Female,18–24,0.3389830508474576,59
+Test,Female,25–34,0.6271186440677966,118
+Test,Female,35–44,0.325,80
+Test,Female,45–49,0.09375,32
+Test,Female,50–55,0.06896551724137931,29
+Test,Female,56+,0.2727272727272727,22
+Test,Male,Under 18,0.14285714285714285,28
+Test,Male,18–24,0.3765432098765432,162
+Test,Male,25–34,0.6345514950166113,301
+Test,Male,35–44,0.3018867924528302,159
+Test,Male,45–49,0.08974358974358974,78
+Test,Male,50–55,0.12857142857142856,70
+Test,Male,56+,0.18518518518518517,54
+Development (out-of-fold),Female,Under 18,0.20967741935483872,62
+Development (out-of-fold),Female,18–24,0.3138075313807531,239
+Development (out-of-fold),Female,25–34,0.6045454545454545,440
+Development (out-of-fold),Female,35–44,0.32945736434108525,258
+Development (out-of-fold),Female,45–49,0.1337579617834395,157
+Development (out-of-fold),Female,50–55,0.09401709401709402,117
+Development (out-of-fold),Female,56+,0.2125,80
+Development (out-of-fold),Male,Under 18,0.11206896551724138,116
+Development (out-of-fold),Male,18–24,0.36858475894245724,643
+Development (out-of-fold),Male,25–34,0.6216653193209377,1237
+Development (out-of-fold),Male,35–44,0.257183908045977,696
+Development (out-of-fold),Male,45–49,0.0989399293286219,283
+Development (out-of-fold),Male,50–55,0.11071428571428571,280
+Development (out-of-fold),Male,56+,0.17857142857142858,224
