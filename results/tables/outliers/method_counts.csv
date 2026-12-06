@@ -1,0 +1,6 @@
+Method,Labels needed,Threshold,Flagged users,Flagged %,Flagged only by this method
+Statistical (IQR),No,"Tukey 1.5 IQR, any of 4 behaviour features",284,4.701986754966887,205
+Proximity (LOF),No,Top 2% LOF (k=20),121,2.0033112582781456,55
+Reconstruction (PCA),No,"Top 2% error, 80% variance PCA",121,2.0033112582781456,54
+Clustering (DBSCAN noise),No,"DBSCAN noise, eps=2.50, min_samples=44",68,1.1258278145695364,2
+Classification (OC-SVM),No,"nu=0.02, gamma=scale",143,2.367549668874172,42

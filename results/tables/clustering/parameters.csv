@@ -1,0 +1,6 @@
+Method,Parameters,Selection evidence
+Representation,"D: 4 standardized behaviour features + 18 genre shares, genre block rescaled to total variance 4",genre multiplier 4.608
+K-Means,"k=6, n_init=10, random_state=42","elbow, silhouette, CH, DB, bootstrap ARI (20 x 80%)"
+Hierarchical,"Ward linkage, Euclidean, cut at 6","cophenetic correlation, linkage comparison"
+DBSCAN,"eps=2.504, min_samples=44",k-distance knee; grid over eps x min_samples
+Grid-based,"2-D PCA of D, g=20, tau=10, 8-neighbour joins",grid over g x tau

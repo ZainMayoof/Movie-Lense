@@ -1,0 +1,4 @@
+Method,"Fit and score seconds (6,040 x 22)"
+Proximity (LOF),0.09093670000015663
+Reconstruction (PCA),0.005063314000153696
+Classification (OC-SVM),0.08160876900001313

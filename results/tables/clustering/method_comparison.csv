@@ -1,0 +1,5 @@
+Method,Input,Clusters,Noise %,Silhouette,Davies-Bouldin,Stability evidence
+K-Means (k=6),"D, 22-D",6,0.0,0.1382175299737635,1.7620522881141742,bootstrap ARI 0.96; seed ARI 0.99
+"Hierarchical (Ward, cut 6)","D, 22-D",6,0.0,0.08871655474636533,2.136151852144927,ARI vs K-Means 0.44
+"DBSCAN (eps=2.50, ms=44)","D, 22-D",1,1.1258278145695364,,,23 of 24 settings give at most 1 cluster
+"Grid (g=20, tau=10)","D, 2-D PCA",1,8.460264900662251,,,20 of 20 settings give at most 1 cluster with >= 1% of users

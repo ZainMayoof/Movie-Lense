@@ -1,0 +1,7 @@
+Feature A,Feature B,Spearman rho
+MeanRating,HighRatingShare,0.9630706357103533
+MeanRating,LowRatingShare,-0.8419534674067116
+RatingStd,LowRatingShare,0.8145684012943357
+HighRatingShare,LowRatingShare,-0.7964029458258148
+MeanRating,RatingStd,-0.5003158749922819
+RatingStd,HighRatingShare,-0.482890406774865

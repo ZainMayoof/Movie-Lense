@@ -1,0 +1,6 @@
+Method,Statistical (IQR),Proximity (LOF),Reconstruction (PCA),Clustering (DBSCAN noise),Classification (OC-SVM)
+Statistical (IQR),284,45,18,31,57
+Proximity (LOF),45,121,24,39,45
+Reconstruction (PCA),18,24,121,44,49
+Clustering (DBSCAN noise),31,39,44,68,47
+Classification (OC-SVM),57,45,49,47,143

@@ -1,0 +1,20 @@
+Check,Method,Flagged,Jaccard with main setting,Share of consensus users caught %
+Budget 1%,Proximity (LOF),60,0.49586776859504134,50.0
+Budget 1%,Reconstruction (PCA),60,0.49586776859504134,40.909090909090914
+Budget 1%,Classification (OC-SVM),60,0.4195804195804196,63.63636363636363
+Budget 2%,Proximity (LOF),121,1.0,75.75757575757575
+Budget 2%,Reconstruction (PCA),121,1.0,56.060606060606055
+Budget 2%,Classification (OC-SVM),121,0.8461538461538461,80.3030303030303
+Budget 5%,Proximity (LOF),302,0.40066225165562913,86.36363636363636
+Budget 5%,Reconstruction (PCA),302,0.40066225165562913,69.6969696969697
+Budget 5%,Classification (OC-SVM),302,0.4735099337748344,100.0
+LOF n_neighbors=10,Proximity (LOF),121,0.5220125786163522,
+LOF n_neighbors=50,Proximity (LOF),121,0.4319526627218935,
+PCA 70% variance (5 comps),Reconstruction (PCA),121,0.47560975609756095,
+PCA 90% variance (9 comps),Reconstruction (PCA),121,0.4578313253012048,
+OC-SVM gamma x0.5,Classification (OC-SVM),123,0.52,
+OC-SVM gamma x2.0,Classification (OC-SVM),286,0.1883656509695291,
+IQR multiplier 3,Statistical (IQR),12,0.04225352112676056,
+z-score |z| > 3,Statistical (IQR),123,0.43309859154929575,
+DBSCAN eps x0.9,Clustering (DBSCAN noise),202,0.33663366336633666,
+DBSCAN eps x1.1,Clustering (DBSCAN noise),34,0.5,

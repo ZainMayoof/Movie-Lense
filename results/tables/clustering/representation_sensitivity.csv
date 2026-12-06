@@ -1,0 +1,3 @@
+Check,ARI
+K-Means k=6 on representation A vs D,0.34340143602105005
+K-Means k=6 on representation B vs D,0.3357273584181957

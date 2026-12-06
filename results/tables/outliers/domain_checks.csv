@@ -1,0 +1,7 @@
+Domain check,All users,Flagged by >= 1 method,Flagged by >= 3 methods,Share of check caught (>= 1 method) %
+Harsh rater (mean rating < 2.5),55,55,16,100.0
+Very generous (mean rating > 4.6),41,19,6,46.34146341463415
+Near-constant ratings (rating SD < 0.5),17,16,8,94.11764705882352
+Old-film focus (mean release year < 1970),146,129,15,88.35616438356165
+Niche-genre focus (a genre outside the 5 most rated > 50% of films),387,153,44,39.53488372093023
+"Very heavy rater (> 1,000 ratings)",40,6,0,15.0
