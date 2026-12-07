@@ -1,0 +1,3 @@
+Series,ADF statistic,p-value,Lags used,Observations,5% critical value
+log counts,-1.2626067782177792,0.6461014934175799,1,86,-2.895783561573195
+first difference of log counts,-11.720613515312174,1.4163434842193124e-21,0,86,-2.895783561573195

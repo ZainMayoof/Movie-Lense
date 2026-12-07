@@ -1,0 +1,8 @@
+Variant,Validation RMSE
+"Moving average, 2 weeks",274.874977496151
+"Moving average, 4 weeks",227.89718044267576
+"Moving average, 8 weeks",216.47393964222823
+"Simple exponential smoothing, raw counts",261.6588247561528
+"Simple exponential smoothing, log counts (used)",268.44951957608527
+"Damped Holt trend, raw counts",273.55143870716313
+"Damped Holt trend, log counts (used)",265.29874678275695
