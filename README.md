@@ -12,9 +12,9 @@ The goal is to understand audience preferences from rating behaviour in ways tha
 | 2 | `notebooks/02_Preprocessing.ipynb` | Cleaning, integration, features, splits | Complete |
 | 3 | `notebooks/03_Association_Mining.ipynb` | Movies and genres liked together | Complete |
 | 4 | `notebooks/04_Classification.ipynb` | Age group prediction | Complete |
-| 5 | `notebooks/05_Clustering.ipynb` | Audience segments | Not yet implemented |
-| 6 | `notebooks/06_Outlier_Detection.ipynb` | Unusual rating profiles | Not yet implemented |
-| 7 | `notebooks/07_Time_Series.ipynb` | Rating activity over time and forecasting | Not yet implemented |
+| 5 | `notebooks/05_Clustering.ipynb` | Audience segments | Complete |
+| 6 | `notebooks/06_Outlier_Detection.ipynb` | Unusual rating profiles | Complete |
+| 7 | `notebooks/07_Time_Series.ipynb` | Rating activity over time and forecasting | Complete |
 
 `run_all.py` and `src/utils.py` are placeholders. Run the notebooks as described below.
 
@@ -31,7 +31,11 @@ data/raw/ml-1m/          original files (you download these)
             data/processed/             baskets, user profiles, splits
                     |
                     |-- Part 3: Association mining --> results/{figures,tables}/association/
-                    `-- Part 4: Classification ------> results/{figures,tables}/classification/
+                    |-- Part 4: Classification ------> results/{figures,tables}/classification/
+                    |-- Part 5: Clustering ----------> results/{figures,tables}/clustering/
+                    |       |
+                    |       `-- Part 6: Outlier detection --> results/{figures,tables}/outliers/
+                    `-- Part 7: Time series ---------> results/{figures,tables}/time_series/
 ```
 
 ### Part 1: Exploratory data analysis
@@ -45,6 +49,15 @@ Each user is one transaction. Items are movies rated 4 or higher, or genres that
 
 ### Part 4: Age group classification
 Predicts one of seven age groups from a new user's first ratings. A majority baseline, Decision Tree, Naive Bayes, KNN and Logistic Regression are compared using pipelines fitted on training folds only and stratified 5-fold cross-validation, followed by a final evaluation on held-out test users. Age, gender, occupation, ZIP code and UserID are never predictors. Gender is used only to compare performance between groups.
+
+### Part 5: Audience segments (clustering)
+Groups users by rating behaviour and genre shares using K-Means, hierarchical clustering (Ward), DBSCAN and a grid-based method. It checks whether the data has a cluster structure, chooses parameters with the elbow, silhouette and k-distance plots, tests stability with bootstrap resampling, and describes each segment. Its cluster labels are saved for Part 6.
+
+### Part 6: Outlier detection (unusual rating profiles)
+Flags unusual users with five methods: IQR fences, Local Outlier Factor, PCA reconstruction error, DBSCAN noise and a One-Class SVM. There are no labels for fake or erroneous accounts, so the notebook compares which users each method flags, checks representative cases, and tests sensitivity and stability. Users flagged by at least three methods go on a review list.
+
+### Part 7: Time series (rating activity)
+Analyses weekly rating counts (trend, variation, stationarity) and forecasts them with a naive baseline, a 4-week moving average, simple exponential smoothing, a damped Holt trend and ARIMA. Weeks are split by date (60/20/20). The model is chosen on the validation weeks and evaluated once on the test weeks using RMSE and MAE.
 
 ## Main results
 
@@ -68,6 +81,41 @@ All three algorithms return identical itemsets and support counts. Strong movie 
 | **Logistic Regression** (selected) | **0.275** | 0.262 | 0.382 |
 
 Logistic Regression on the first 20 ratings was selected by cross-validated macro-F1. The signal is weak: the model is much better than the baseline but wrong for most users, and finds only 11% of under-18 users. It must not be used for age verification or parental controls.
+
+### Audience segments
+
+| Method | Clusters | Silhouette | Stability |
+|---|---|---|---|
+| **K-Means** (selected, k = 6) | 6 | 0.138 | bootstrap ARI 0.96 |
+| Hierarchical (Ward, cut at 6) | 6 | 0.089 | ARI 0.44 against K-Means |
+| DBSCAN | 1 (1.1% noise) | - | 23 of 24 settings give at most 1 cluster |
+| Grid-based | 1 (8.5% noise) | - | 20 of 20 settings give at most 1 cluster |
+
+The six K-Means segments are Heavy, broad-taste raters (23%), Recent-drama viewers (20%), Action and sci-fi fans (16%), Classic-film enthusiasts (15%), Critical, variable raters (14%) and Comedy and family viewers (11%). The density-based methods find a single dense group, so the segments are useful groupings rather than clearly separated clusters.
+
+### Outlier detection
+
+| Method | Users flagged | Share |
+|---|---|---|
+| Statistical (IQR) | 284 | 4.7% |
+| Proximity (LOF, top 2%) | 121 | 2.0% |
+| Reconstruction (PCA, top 2%) | 121 | 2.0% |
+| Clustering (DBSCAN noise) | 68 | 1.1% |
+| Classification (One-Class SVM) | 143 | 2.4% |
+
+66 users are flagged by at least three methods and form the review list. Typical cases are users who give almost only 1-star ratings or who rate one niche genre (such as Film-Noir or War) almost exclusively. Without labels, these are users to check, not confirmed problems.
+
+### Rating activity forecasting (test weeks, one week ahead)
+
+| Model | RMSE | MAE | RMSE vs naive |
+|---|---|---|---|
+| Naive baseline | 261 | 208 | - |
+| **4-week moving average** (selected) | 197 | 148 | 24.5% lower |
+| Damped Holt trend | 221 | 168 | 15.3% lower |
+| Simple exponential smoothing | 222 | 169 | 14.9% lower |
+| ARIMA(0,1,1) | 222 | 170 | 14.8% lower |
+
+90.5% of all ratings were made in 2000, after which activity falls to a few hundred ratings a week. The moving average was chosen on the validation weeks and beats the naive baseline on the test weeks, but a typical miss is still about 40% of a week's activity.
 
 ## How to run
 
@@ -101,7 +149,7 @@ data/raw/ml-1m/
 ```
 
 ### 3. Run the notebooks
-Run them in order. Part 2 must run before Parts 3 and 4.
+Run them in order. Part 2 must run before Parts 3 to 7, and Part 5 must run before Part 6.
 
 Interactively:
 
@@ -112,13 +160,14 @@ jupyter notebook
 Or from the command line:
 
 ```bash
-for nb in 01_EDA 02_Preprocessing 03_Association_Mining 04_Classification; do
+for nb in 01_EDA 02_Preprocessing 03_Association_Mining 04_Classification \
+          05_Clustering 06_Outlier_Detection 07_Time_Series; do
   jupyter nbconvert --to notebook --execute --inplace \
     --ExecutePreprocessor.timeout=1500 "notebooks/$nb.ipynb"
 done
 ```
 
-Parts 3 and 4 take a few minutes each on a recent laptop. Running the notebooks overwrites the saved outputs, figures and tables.
+Parts 3 to 6 take a few minutes each on a recent laptop. Running the notebooks overwrites the saved outputs, figures and tables.
 
 ### Reproducibility
 Random steps use seed 42 and package versions are pinned in `requirements.txt`. Runtimes differ between machines, and small numerical or image differences can appear across platforms.
