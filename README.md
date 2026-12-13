@@ -16,7 +16,7 @@ The goal is to understand audience preferences from rating behaviour in ways tha
 | 6 | `notebooks/06_Outlier_Detection.ipynb` | Unusual rating profiles | Complete |
 | 7 | `notebooks/07_Time_Series.ipynb` | Rating activity over time and forecasting | Complete |
 
-`run_all.py` and `src/utils.py` are placeholders. Run the notebooks as described below.
+`src/utils.py` is a placeholder. Run the notebooks as described below, or all of them with `python run_all.py`.
 
 ## How it works
 
@@ -167,6 +167,8 @@ for nb in 01_EDA 02_Preprocessing 03_Association_Mining 04_Classification \
 done
 ```
 
+`python run_all.py` runs the same loop.
+
 Parts 3 to 6 take a few minutes each on a recent laptop. Running the notebooks overwrites the saved outputs, figures and tables.
 
 ### Reproducibility
@@ -184,7 +186,7 @@ Movie-Lense/
 ├── src/                shared code (placeholder)
 ├── data/               raw and processed data (not tracked by Git)
 ├── requirements.txt
-└── run_all.py          
+└── run_all.py          runs all seven notebooks in order
 ```
 
 ## Ethics and limitations
